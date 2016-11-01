@@ -1,2 +1,5 @@
-Welcome to the EasyWaitService wiki!
+Central page to host details relevant for this project 
+
+# Developer Resources
+
 
