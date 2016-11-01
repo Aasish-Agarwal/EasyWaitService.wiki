@@ -43,10 +43,10 @@ balance_value
 ``````
 ## Return Code:
 ### 200 OK
-* Either a list of receipts or a blank list is returned
+* Return the list of receipts
 
 ### 404 Not Found
-* No data found matching the query
+* No receipts found matching the condition
 
 ### 401 Unauthorized
 * No Token
