@@ -6,3 +6,6 @@ Authentication
 * 12 - Invalid JWT Token
 * 13 - Token Absent
 
+Receipt Search
+* 20 - No Matching Records Found
+* 21 - System Exception
