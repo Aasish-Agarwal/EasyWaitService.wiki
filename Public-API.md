@@ -45,6 +45,9 @@ balance_value
 ### 200 OK
 * Either a list of receipts or a blank list is returned
 
+### 404 Not Found
+* No data found matching the query
+
 ### 401 Unauthorized
 * No Token
 * Invalid Access Token
